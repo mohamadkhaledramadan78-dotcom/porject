@@ -10,7 +10,7 @@ const App = () => {
 
   // Read Excel
   const getData = () => {
-    fetch('http://localhost:3000/students')
+    fetch('https://api-69ct.onrender.com/students')
       .then(response => response.json())
       .then(data => {
         const serverData = data.map(student => ({
