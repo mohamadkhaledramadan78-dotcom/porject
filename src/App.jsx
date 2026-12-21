@@ -33,7 +33,7 @@ const App = () => {
 
   // Create Student
   const CreateStudents = () => {
-    fetch('http://localhost:3000/CreateStudents', {
+    fetch('https://api-69ct.onrender.com/CreateStudents', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
